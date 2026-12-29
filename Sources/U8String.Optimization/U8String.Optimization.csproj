@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <Authors>neon-sunset</Authors>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <RepositoryUrl>https://github.com/U8String/U8String</RepositoryUrl>
     <PackageProjectUrl>https://github.com/U8String/U8String</PackageProjectUrl>
     <PackageTags>Utf8;Utf8String;UTF-8;Unicode;String;U8String;SourceGen;CodeAnalysis</PackageTags>
@@ -45,6 +45,7 @@
 
   <ItemGroup>
     <None Include="$(MSBuildThisFileDirectory)/README.md" Pack="true" PackagePath="/" />
+    <None Include="$(MSBuildThisFileDirectory)../../LICENSE" Pack="true" PackagePath="" />
     <None Include="$(MSBuildThisFileDirectory)../../logo.png" Pack="true" PackagePath="/" />
   </ItemGroup>
 
